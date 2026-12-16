@@ -2,7 +2,7 @@
  * The line splitter two readers over the CLI's `stream-json` stdout share: the
  * usage meter (`usage.ts`) and the job-log renderer (`stream-render.ts`). Its
  * own module because it is now used twice, and two copies would be two ideas
- * of what happens to a line too long to hold (`docs/typescript-style.md`).
+ * of what happens to a line too long to hold (`docs/standards/typescript-style.md`).
  *
  * Stateful but not a shell: bytes in at arbitrary chunk boundaries, whole
  * lines out. Nothing here opens a file, spawns anything, or reads a clock.

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "revision": "f7398756045a0e5867e498cfa30043ed2ee5e51d",
+  "dirty": false,
+  "files": {
+    "doc-comments": "c78d869d040c03bacc3b54e14e78cf1f33d7aa227681d525e8c2f9d161257f30",
+    "typescript-style": "f8c78d398500f2f2a62ad710796b9ff6f7eb9a50853bb08efb53382d4defc017"
+  }
+}

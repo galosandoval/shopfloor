@@ -11,3 +11,8 @@ package-lock.json
 
 # Changesets generated
 CHANGELOG.md
+
+# Generated standards and their checksums
+docs/standards/typescript-style.md
+docs/standards/doc-comments.md
+docs/standards/.standards-sync.json

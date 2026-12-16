@@ -883,8 +883,9 @@ it, and what happens when the ceiling trips.
 Where a piece of agent context lives is decided by one line: **standards are
 per-repository and live in the repository; procedures are cross-repository and
 arrive as skills.** This repository's coding standards are therefore files here
-— [`docs/typescript-style.md`](./docs/typescript-style.md) and
-[`docs/doc-comments.md`](./docs/doc-comments.md) — and multi-step procedures
+— [Shopfloor rules](./docs/standards/project-overrides.md),
+[TypeScript style](./docs/standards/typescript-style.md) and
+[documentation comments](./docs/standards/doc-comments.md) — and multi-step procedures
 (implement, review, TDD) stay out of the repo as installed skills.
 
 Two failures forced the boundary, and both are why it should not be moved back:
@@ -918,8 +919,19 @@ came from the author's `coding-standards` skill in
 [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, © Matt Pocock).
 The fork's licence does not reach them: `git log` on the source files shows both
 were written by this package's author, and neither contains upstream text. No
-MIT notice is owed, and the copies here are edited to fit this repository rather
-than kept diffable against the skill.
+MIT notice is owed.
+
+**Updating standards.** Edit shared guidance in the skills checkout. Keep
+Shopfloor-specific rules in [project overrides](./docs/standards/project-overrides.md).
+These take precedence. Both agents read the same index through `CLAUDE.md`
+and its `AGENTS.md` symlink.
+
+From a clean skills checkout, run
+`scripts/sync-standards.sh /path/to/shopfloor --check` to preview drift.
+Omit `--check` to refresh the two generated references. Review and commit them
+with [the manifest](./docs/standards/.standards-sync.json), which records the
+source revision and hashes. CI and reviewers can read the checked-in files
+without a separate skills checkout.
 
 ## Known gaps
 

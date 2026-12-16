@@ -1,7 +1,7 @@
 /**
  * Narrowing an `unknown` parsed from JSON to a plain object, and nothing more.
  *
- * Extracted once a third caller needed it (`docs/typescript-style.md`: only
+ * Extracted once a third caller needed it (`docs/standards/typescript-style.md`: only
  * extract to a separate file when it is reused) — the webhook payload reader,
  * the usage stream, and the trajectory reader all fold untrusted JSON, and
  * three copies is three ideas of whether an array counts as a record. It does
