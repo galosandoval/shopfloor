@@ -43,7 +43,7 @@ export function asExecFailure(error: unknown): ExecFailure {
  * of complaint, falling back to `fallback` when it said nothing — a binary that
  * was never found writes no stderr at all.
  *
- * Extracted once two shells needed it (`docs/typescript-style.md`: only extract
+ * Extracted once two shells needed it (`docs/standards/typescript-style.md`: only extract
  * to a separate file when it is reused). Both are `gh` probes whose refusal
  * quotes what `gh` said, and a second copy is a second idea of what counts as
  * "what it said".

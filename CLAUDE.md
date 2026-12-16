@@ -14,8 +14,9 @@ reading at the first sentence.
 
 - [`CONTEXT.md`](./CONTEXT.md) — architecture, module map, run flow, invariants.
 - [`docs/testing.md`](./docs/testing.md) — read before writing a test.
-- [`docs/typescript-style.md`](./docs/typescript-style.md) — size, colocation, extraction.
-- [`docs/doc-comments.md`](./docs/doc-comments.md) — when a comment becomes a doc block.
+- [Shopfloor coding rules](./docs/standards/project-overrides.md) — read first for code changes. These take precedence over the shared references.
+- [TypeScript style](./docs/standards/typescript-style.md) — size, colocation, extraction.
+- [Documentation comments](./docs/standards/doc-comments.md) — when a comment becomes a doc block.
 - [`VERSIONING.md`](./VERSIONING.md) — changesets, the release flow, why it is automatic.
 - [`README.md`](./README.md) — the consumer-facing API; keep it accurate.
 
@@ -45,9 +46,10 @@ about whether a run calls it.
 
 **Procedure ships, standards do not.** Skills arrive with an install as the
 bundled plugin; opinionated standards never do, and a consumer's own live in the
-repository being worked on. This repository's standards are the docs linked
-above — why they live here rather than in a skill is
-[`CONTEXT.md`](./CONTEXT.md#standards-in-repo-procedures-in-skills).
+repository being worked on. Read the checked-in references above. Edit local rules in
+`project-overrides.md` and follow the
+[sync instructions](./CONTEXT.md#standards-in-repo-procedures-in-skills)
+for shared changes.
 
 The public surface is `src/index.ts`, nothing else.
 
